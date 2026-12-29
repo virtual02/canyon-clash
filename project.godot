@@ -1,0 +1,30 @@
+; Engine configuration file.
+; 峡谷争锋 Canyon Clash —— 单人 5v5 三路 MOBA
+
+config_version=5
+
+[application]
+
+config/name="Canyon Clash"
+config/description="峡谷争锋：单人可玩的 5v5 三路 MOBA（1 名玩家 + 4 名 AI 队友 vs 5 名 AI）。"
+run/main_scene="res://menu.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Game="*res://scripts/game.gd"
+Sfx="*res://scripts/audio.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.039, 0.047, 0.078, 1)
